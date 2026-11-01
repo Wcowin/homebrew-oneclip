@@ -1,6 +1,6 @@
 cask "oneclip" do
-  version "2.1.1"
-  sha256 "1db1f40a6237d200bd1a1927fff835d13a6536d796ea164171ebff859134c6a3"
+  version "2.1.2"
+  sha256 "f087b64637af863e8911435a7d205eece2169aeb6d696455b2eb8d13883ff6ee"
 
   url "https://gitee.com/oneclip/OneClip/releases/download/#{version}/OneClip-#{version}.dmg"
   name "OneClip"
